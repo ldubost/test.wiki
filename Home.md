@@ -4,4 +4,4 @@
 * This is a list item 2
 * [[Page2]]
 
-[logo.png]
+[[logo.png]]
