@@ -1,7 +1,22 @@
 # Welcome to the test wiki!
 
-* This is a list item 1
-* This is a list item 2
-* [[Page3]]
+This is a nice wiki page with a bit all the markdown syntax..
 
-[[images/logo.png]]
+* [[TestPage1]]
+* [[TestPage2]]
+
+## Section level 2
+
+Here is some **bold** and _italic_ and some code:
+
+`def a = 1;`
+
+### Section level 3
+
+1. numbered list
+1. numbered list
+
+> Quoting some content
+
+***
+
