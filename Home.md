@@ -1,6 +1,6 @@
 # Welcome to the test wiki!
 
-This is a nice wiki page with a bit all the markdown syntax..
+This is a nice wiki page with a bit all the markdown syntax.
 
 * [[TestPage1]]
 * [[TestPage2]]
@@ -18,5 +18,4 @@ Here is some **bold** and _italic_ and some code:
 
 > Quoting some content
 
-***
-
+Here I am.
