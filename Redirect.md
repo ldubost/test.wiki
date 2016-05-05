@@ -1,3 +1,1 @@
-<script>
-location = "http://localhost:8000"
-</script>
+refresh: content="0; url=http://example.com/"
